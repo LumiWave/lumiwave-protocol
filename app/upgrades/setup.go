@@ -57,6 +57,7 @@ func Setup(deps Dependencies) error {
 		v0010(deps),
 		v0012(),
 		v0013(),
+		v0014(),
 	}
 
 	for _, def := range definitions {
