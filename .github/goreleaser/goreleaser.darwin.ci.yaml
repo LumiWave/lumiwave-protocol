@@ -4,7 +4,7 @@ project_name: lumiwave-protocold
 
 env:
   - CGO_ENABLED=1
-  - COSMWASM_VERSION=v2.2.4
+  - COSMWASM_VERSION=v2.3.7
   - TM_VERSION=v0.38.11
 
 builds:
